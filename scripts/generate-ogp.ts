@@ -13,10 +13,11 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" v
   <rect x="16" y="0" width="6" height="630" fill="#b56a3d"/>
   <text x="96" y="196" font-family="${FONT}" font-size="74" font-weight="700" fill="#134a3d">ガジュマルの</text>
   <text x="96" y="286" font-family="${FONT}" font-size="74" font-weight="700" fill="#134a3d">育て方・種類ガイド</text>
-  <text x="96" y="372" font-family="${FONT}" font-size="26" fill="#4f5560">絞め殺しの木の生態、品種と育て方、ASPCAに基づくペット安全性、</text>
-  <text x="96" y="410" font-family="${FONT}" font-size="26" fill="#4f5560">沖縄のキジムナー伝承まで。出典で確かめる無料の総合ガイド</text>
-  <line x1="96" y1="476" x2="720" y2="476" stroke="#d9d1bd" stroke-width="2"/>
-  <text x="96" y="528" font-family="${FONT}" font-size="24" fill="#1f6b5a" font-weight="600">study-apps.com/gajumaru-info/</text>
+  <text x="96" y="364" font-family="${FONT}" font-size="26" fill="#4f5560">絞め殺しの木の生態、品種と育て方、</text>
+  <text x="96" y="402" font-family="${FONT}" font-size="26" fill="#4f5560">ASPCAに基づくペット安全性、沖縄のキジムナー伝承まで。</text>
+  <text x="96" y="440" font-family="${FONT}" font-size="26" fill="#4f5560">出典で確かめる無料の総合ガイド</text>
+  <line x1="96" y1="488" x2="720" y2="488" stroke="#d9d1bd" stroke-width="2"/>
+  <text x="96" y="536" font-family="${FONT}" font-size="24" fill="#1f6b5a" font-weight="600">study-apps.com/gajumaru-info/</text>
   <!-- ガジュマル（樹冠と気根） -->
   <g transform="translate(1000 300)">
     <circle r="120" fill="#ffffff" stroke="#1f6b5a" stroke-width="3"/>
