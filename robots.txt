@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://study-apps.com/gajumaru-info/sitemap.xml
